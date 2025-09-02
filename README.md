@@ -6,10 +6,6 @@
 
 > 有一个 5 小时的 YouTube 视频但没有时间观看？这个 LLM 应用程序提取主要话题并用 5 岁小孩能理解的方式解释给你，让你在几分钟内就能掌握要点。
 
-<div align="center">
-  <img src="./assets/front.png" width="700"/>
-</div>
-
 ## ✨ 功能特点
 
 - 🎯 **智能话题提取**: 自动识别视频中最有趣的 5 个话题
@@ -155,16 +151,6 @@ shared = {
 - **视频处理**: youtube-transcript-api
 - **HTML 生成**: BeautifulSoup4
 - **数据格式**: YAML
-
-## 🎓 学习资源
-
-### YouTube 教程
-
-<div align="center">
-  <a href="https://youtu.be/wc9O-9mcObc" target="_blank">
-    <img src="./assets/youtube.png" width="500" alt="YouTube教程">
-  </a>
-</div>
 
 
 ## 🤝 贡献
